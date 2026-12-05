@@ -14,6 +14,6 @@
 HZ = 50
 seconds = 3
 impact_g = 2.5
-# TODO 1：samples = ?
-# TODO 2：numbers = ?
-# TODO 3：換算 m/s²，用 round(數字, 1) 取一位小數
+samples = HZ * seconds
+numbers = samples * 3
+acceleration = round(impact_g * 9.8, 1)
